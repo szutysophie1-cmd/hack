@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Hacker Terminal Simulator</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    :root{
+      --bg:#041014;
+      --panel:#001210;
+      --text:#00ff88;
+      --muted:#0fbf8f88;
+      --accent:#00ffd5;
+      --glass: rgba(255,255,255,0.03);
+      --mono: "Courier New", Courier, monospace;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%; margin:0; font-family:var(--mono); background:
+      radial-gradient(1000px 500px at 10% 10%, rgba(0,255,150,0.02), transparent),
+      var(--bg); color:var(--text)}
+    .wrap{max-width:900px;margin:40px auto;padding:20px}
+    .term {
+      background: linear-gradient(180deg, rgba(0,0,0,0.45), rgba(0,0,0,0.25));
+      border-radius:12px;
+      padding:16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      border:1px solid rgba(0,255,160,0.06);
+    }
+    .header {
+      display:flex;align-items:center;gap:12px;margin-bottom:12px;
+    }
+    .dots{
+      display:flex;gap:6px;
+    }
+    .dot{
+      width:12px;height:12px;border-radius:50%;
+      background:linear-gradient(180deg,#0f0,#070);
+      box-shadow:0 0 6px rgba(0,255,150,0.25) inset;
+      border:1px solid rgba(255,255,255,0.03)
+    }
+    .title {flex:1;color:var(--muted); font-size:14px}
+    .screen{
+      background: linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0
